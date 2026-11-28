@@ -1,1 +1,5 @@
 # kubenetes
+
+## License
+
+[MIT](LICENSE)
