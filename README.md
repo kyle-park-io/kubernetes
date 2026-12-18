@@ -1,4 +1,4 @@
-# kubenetes
+# kubernetes
 
 ## License
 
